@@ -1,0 +1,2 @@
+mkdir -p .claude/skills
+git clone https://github.com/therealXiaomanChu/ex-partner-skill .claude/skills/create-ex
